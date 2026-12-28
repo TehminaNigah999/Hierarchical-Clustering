@@ -1,0 +1,6 @@
+Hierarchical Clustering Evaluation
+----------------------------------
+Algorithm: Agglomerative Clustering
+Linkage: Ward
+Number of Clusters: 5
+Silhouette Score: 0.5538
